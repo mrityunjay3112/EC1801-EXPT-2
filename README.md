@@ -21,8 +21,12 @@ File name	Purpose
 logic_gates.v	Logic-gate RTL
 logic_gates_tb.v	All input combinations and VCD generation
  # Verilog  Program
+<img width="948" height="130" alt="Screenshot 2026-12-03 142107" src="https://github.com/user-attachments/assets/1d3f55fd-659b-45d5-84a4-4e6020fe2acc" />
 
 # **Test Bench Program**
+
+<img width="967" height="637" alt="Screenshot 2026-12-03 142143" src="https://github.com/user-attachments/assets/1f6393c6-50af-4d24-b187-5f9a5d411e08" />
+<img width="958" height="680" alt="Screenshot 2026-12-03 143958" src="https://github.com/user-attachments/assets/76b06133-9be9-424d-9aab-513b593194b7" />
 
 
 
@@ -79,6 +83,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 Output
 # OUTPUT
 
+<img width="956" height="512" alt="Screenshot 2026-12-03 144017" src="https://github.com/user-attachments/assets/ff47d561-b7a8-4210-80ce-b68d9aac4aae" />
 
  
 # Viva-Voce Questions
